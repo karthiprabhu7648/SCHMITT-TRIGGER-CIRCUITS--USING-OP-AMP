@@ -42,15 +42,16 @@ R2=39 KΩ
 
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 1 59 26 PM" src="https://github.com/user-attachments/assets/a905d5ea-c432-4702-9118-260a9930a135" />
+
 
 
 # TABULATION:
 
 | Signal Type          | Amplitude (V) | Time Period (ms) | Frequency (Hz) |
 |----------------------|--------------|------------------|----------------|
-| Sine Wave Input      |              |                  |                |
-| Square Wave Output   |              |                  |                |
+| Sine Wave Input      |   10.20      |   2.20ms         |    455.0Hz     |
+| Square Wave Output   |   8.40       |   2.20ms         |    455.0Hz     |
 
   # RESULT:
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
